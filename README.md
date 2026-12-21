@@ -19,6 +19,6 @@ This is an MVP, not a production-ready legal assistant. It does **not** call a g
 - Android Studio with JDK 17
 - Android SDK 35
 - Gradle 8.9 (or use Android Studio's Gradle integration)
-- Open this folder and build the `app` debug variant.
+- Open the repository root and build the `app` debug variant, or run `gradle assembleDebug`.
 
-The project does not include a Gradle wrapper JAR. GitHub Actions installs Gradle 8.9 to build it.
+The project does not include a Gradle wrapper JAR. GitHub Actions installs Gradle 8.9 and builds the debug APK on pushes to `main` or when manually triggered.
